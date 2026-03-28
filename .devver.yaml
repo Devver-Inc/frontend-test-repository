@@ -1,0 +1,6 @@
+project: my-react-app
+services:
+  web:
+    root: .
+    build: bun run build
+    start: bun run start
