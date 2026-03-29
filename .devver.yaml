@@ -3,4 +3,4 @@ services:
   web:
     root: .
     build: bun run build
-    start: bun run dev
+    start: bun run preview
